@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-zEDo2otX0CH3IgbB00ZxHElovPYJimtpQue5ISEMOMg=' 'sha256-CNUm28lqNYxB1t0M6b2QAFD50h/5Ntlr+PZ1CjKy7q0='; style-src 'sha256-xeUefcqeTqOq9Z5sDqqLS/e37USewz7oJQPTnSn9QSQ='; font-src data:; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-zEDo2otX0CH3IgbB00ZxHElovPYJimtpQue5ISEMOMg=' 'sha256-lPIwc4wrG/S7eVZc3UXEQDJHtHe1YKIH0aKKYKGYgk0='; style-src 'sha256-xeUefcqeTqOq9Z5sDqqLS/e37USewz7oJQPTnSn9QSQ='; font-src data:; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'" />
 <meta name="robots" content="noindex" />
 <script>(function () {
   'use strict';
@@ -167,7 +167,7 @@
     note.id = 'demo-note';
     note.setAttribute('role', 'status');
     document.body.appendChild(note);
-    document.getElementById('demo-reset').addEventListener('click', function () { location.reload(); });
+    document.getElementById('demo-reset').addEventListener('click', function () { location.href = location.pathname + location.search; });
     seed();
   }
 
